@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Invitación digital de boda para Johana & Gustavo. Acompáñanos en este día especial.">
+  <meta name="keywords" content="boda, invitación, Johana, Gustavo, matrimonio, evento">
+  <title>Invitación de Boda - Johana & Gustavo</title>
+  <link rel="icon" href="favicon.ico">
+  <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto&display=swap" rel="stylesheet">
+  <style>
+    body {
+      font-family: 'Roboto', sans-serif;
+      background: none;
+    }
+    .title-font {
+      font-family: 'Great Vibes', cursive;
+    }
+    #welcome-screen {
+      background-image: url('https://tu-servidor.com/imagen-inicio.jpg');
+      background-size: cover;
+      background-position: center;
+    }
+    #main-content {
+      background-image: url(https://i.postimg.cc/5tY9WgGs/bokeh-2072271-1280.jpg);
+      background-size: cover;
+      background-position: center;
+    }
+    .transition-fade {
+      transition: opacity 0.5s ease-in-out;
+    }
+  </style>
+</head>
+
+<body class="text-black min-h-screen flex flex-col items-center justify-center">
+
+  <!-- Pantalla de bienvenida -->
+  <div id="welcome-screen" class="fixed inset-0 flex items-center justify-center z-50 text-black transition-fade bg-cover bg-center" style="background-image: url('https://i.postimg.cc/5tY9WgGs/bokeh-2072271-1280.jpg');">
+    <div class="border-2 border-pink-300 rounded-2xl pt-16 px-8 pb-8 backdrop-blur-sm bg-white/60 shadow-lg flex flex-col items-center">
+
+      <h1 class="text-5xl title-font mb-4">Johana & Gustavo</h1>
+      <p class="text-lg mb-4">¡Estás invitado a nuestra boda!</p>
+
+      <!-- Cuenta regresiva bienvenida -->
+      <div class="text-center mb-4">
+        <p class="text-md font-semibold">Cuenta regresiva para el gran día:</p>
+        <div class="flex justify-center space-x-3 mt-1 text-base">
+          <span id="welcome-days">0</span>d
+          <span id="welcome-hours">0</span>h
+          <span id="welcome-minutes">0</span>m
+          <span id="welcome-seconds">0</span>s
+        </div>
+      </div>
+
+      <!-- Botones de bienvenida -->
+      <div class="flex flex-col space-y-4 w-full">
+        <button onclick="enterWithMusic()" class="bg-pink-600 text-white px-6 py-3 rounded-xl text-lg hover:bg-pink-700 transition">Entrar con música</button>
+        <button onclick="enterWithoutMusic()" class="bg-gray-400 text-white px-6 py-3 rounded-xl text-lg hover:bg-gray-500 transition">Entrar sin música</button>
+      </div>
+
+      <p class="text-sm italic mt-6 text-center">“Que todas las noches sean noches de boda, que todas las lunas sean lunas de miel”</p>
+    </div>
+  </div>
+
+  <!-- Contenido principal -->
+  <div id="main-content" class="bg-white bg-opacity-90 text-black rounded-2xl shadow-lg pt-20 px-8 pb-8 max-w-2xl w-full hidden transition-fade">
+
+    <h1 class="text-5xl title-font text-center mb-10" id="names">Johana & Gustavo</h1>
+
+    <p class="text-center italic text-base text-gray-700 mb-6">
+      Celebramos el amor que nos une y queremos compartir contigo este día tan especial. ¡Te esperamos en nuestra boda!
+    </p>
+
+    <!-- Fecha y cuenta regresiva en recuadro -->
+    <div class="bg-pink-100 border border-pink-500 rounded-lg p-6 text-center mb-6">
+      <h2 class="text-2xl italic text-base text-center mb-4">- 29.11.2025 -</h2>
+
+      <div id="countdown">
+        <p class="text-2xl italic text-base text-pink-700 mb-2">Faltan</p>
+        <div class="flex justify-center space-x-4 mt-2 text-lg">
+          <span id="days">0</span> días
+          <span id="hours">0</span> hrs
+          <span id="minutes">0</span> min
+          <span id="seconds">0</span> seg
+        </div>
+      </div>
+    </div>
+
+    <!-- Nuestra historia -->
+    <section id="nuestra-historia" class="py-12 flex justify-center">
+      <div class="w-full max-w-5xl bg-white border-4 border-fuchsia-400 rounded-2xl shadow-xl p-8">
+        <h2 class="text-4xl title-font text-center mb-2">Nuestra historia</h2>
+        <div class="w-24 h-0.5 bg-pink-500 mx-auto mb-6"></div>
+
+        <!-- Galería en cuadrícula -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-6">
+          <!-- Imagen 1 -->
+          <div class="bg-white shadow-lg border border-fuchsia-300 p-2 rounded flex items-center justify-center">
+            <img src="https://i.postimg.cc/cJG0Qg0F/Whats-App-Image-2025-08-05-at-7-38-59-PM.jpg" class="w-full h-64 object-cover rounded" />
+          </div>
+          <!-- Imagen 2 -->
+          <div class="bg-white shadow-lg border border-fuchsia-300 p-2 rounded flex items-center justify-center">
+            <img src="https://i.postimg.cc/MZn7w1xc/torre-ifel.jpg" class="w-full h-64 object-cover rounded" />
+          </div>
+          <!-- Imagen 3 -->
+          <div class="bg-white shadow-lg border border-fuchsia-300 p-2 rounded flex items-center justify-center">
+            <img src="https://i.postimg.cc/7L1DXHLw/Whats-App-Image-2025-08-05-at-8-43-12-PM.jpg" class="w-full h-64 object-cover rounded" />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <p class="text-center italic text-base text-gray-700 mb-6">
+      “El amor es paciente, es bondadoso. El amor no es envidioso ni jactancioso ni orgulloso.” – 1 Corintios 13:4
+    </p>
+
+    <!-- Separador visual -->
+    <div class="my-10 border-t-2 border-fuchsia-300 w-2/3 mx-auto"></div>
+
+    <!-- Fiesta -->
+    <section class="text-center pt-4 pb-12">
+      <h2 class="text-4xl title-font mb-2">Fiesta</h2>
+      <p class="italic text-base text-gray-700 mb-4">Hagamos una fiesta memorable</p>
+      <div class="w-24 h-0.5 bg-pink-500 mx-auto mb-6"></div>
+
+      <div class="bg-pink-50 border border-pink-500 rounded-2xl p-4 mx-auto max-w-xs shadow-md flex items-center justify-center gap-2 mb-4">
+        <i class="fas fa-user-tie text-pink-500 text-xl"></i>
+        <h3 class="text-pink-500 text-base font-semibold">Dress code</h3>
+      </div>
+
+      <p class="italic text-base text-gray-700 mb-6">Esto no es un funeral, así que ven lleno de colores.</p>
+
+      <div class="flex justify-center">
+        <div class="bg-white shadow-lg border border-fuchsia-300 p-2 rounded-xl max-w-xs">
+          <img src="https://i.postimg.cc/W1y0J62d/Whats-App-Image-2025-08-06-at-11-23-33-AM.jpg" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Separador -->
+    <div class="my-10 border-t-2 border-pink-500 w-2/3 mx-auto"></div>
+
+    <!-- Ceremonia y recepción -->
+    <section class="text-center pt-4 pb-8">
+      <h2 class="text-4xl title-font mb-2">Ceremonia y recepción</h2>
+      <div class="w-24 h-0.5 bg-pink-500 mx-auto mb-6"></div>
+
+      <div class="flex flex-col items-center space-y-4">
+        <div class="bg-pink-100 border border-pink-500 rounded-lg p-4 w-full max-w-md text-center">
+          <div class="flex items-center justify-center space-x-2 mb-1">
+            <i class="fas fa-calendar-day text-pink-600"></i>
+            <h3 class="font-bold text-pink-600">DÍA</h3>
+          </div>
+          <p>Sábado 29 de noviembre – 5:00pm</p>
+        </div>
+
+        <div class="bg-pink-100 border border-pink-500 rounded-lg p-4 w-full max-w-md text-center">
+          <div class="flex items-center justify-center space-x-2 mb-1">
+            <i class="fas fa-map-marker-alt text-pink-600"></i>
+            <h3 class="font-bold text-pink-600">LUGAR</h3>
+          </div>
+          <p>Casa Lima Cantón</p>
+        </div>
+
+        <div class="bg-pink-100 border border-pink-500 rounded-lg p-4 w-full max-w-md text-center">
+          <div class="flex items-center justify-center space-x-2 mb-1">
+            <i class="fas fa-location-arrow text-pink-600"></i>
+            <h3 class="font-bold text-pink-600">DIRECCIÓN</h3>
+          </div>
+          <p>Calle 29 Bis # 6-06 - Bogotá</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Separador -->
+    <div class="my-10 border-t-2 border-pink-500 w-2/3 mx-auto"></div>
+
+    <!-- Mapa -->
+    <div class="mb-6 px-4 max-w-5xl w-full">
+      <h2 class="text-4xl title-font text-center mb-6">Ubicación</h2>
+      <iframe class="w-full h-64 rounded-lg" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3976.8776568033536!2d-74.0674883!3d4.6159042999999995!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e3f999adace5de5%3A0xce4f47262673596b!2sCl.%2029%20Bis%20%236-06%2C%20Bogot%C3%A1!5e0!3m2!1ses!2sco!4v1754413896214!5m2!1ses!2sco" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </div>
+
+  <!-- Audio y lógica de bienvenida -->
+  <audio id="bg-music" loop>
+    <source src="https://www.bensound.com/bensound-music/bensound-romantic.mp3" type="audio/mpeg">
+    Tu navegador no soporta audio HTML5.
+  </audio>
+
+  <script>
+    const music = document.getElementById('bg-music');
+
+    function enterInvitation(playMusic = false) {
+      document.getElementById('welcome-screen').style.opacity = 0;
+      setTimeout(() => {
+        document.getElementById('welcome-screen').style.display = 'none';
+        const main = document.getElementById('main-content');
+        main.classList.remove('hidden');
+        main.style.opacity = 1;
+        if (playMusic) {
+          music.play().catch((e) => {
+            console.log("Reproducción automática bloqueada:", e);
+          });
+        }
+      }, 500);
+    }
+
+    function enterWithMusic() {
+      enterInvitation(true);
+    }
+
+    function enterWithoutMusic() {
+      enterInvitation(false);
+    }
+
+    const weddingDate = new Date('2025-11-29T15:14:00').getTime();
+    const countdown = setInterval(() => {
+      const now = new Date().getTime();
+      const distance = weddingDate - now;
+
+      if (distance < 0) {
+        clearInterval(countdown);
+        document.getElementById('countdown').innerHTML = "¡Ya llegó el gran día!";
+        return;
+      }
+
+      document.getElementById('days').innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
+      document.getElementById('hours').innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      document.getElementById('minutes').innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      document.getElementById('seconds').innerText = Math.floor((distance % (1000 * 60)) / 1000);
+
+      document.getElementById('welcome-days').innerText = Math.floor(distance / (1000 * 60 * 60 * 24));
+      document.getElementById('welcome-hours').innerText = Math.floor((distance % (1000 * 60 * 60 * 24)) / (1000 * 60 * 60));
+      document.getElementById('welcome-minutes').innerText = Math.floor((distance % (1000 * 60 * 60)) / (1000 * 60));
+      document.getElementById('welcome-seconds').innerText = Math.floor((distance % (1000 * 60)) / 1000);
+    }, 1000);
+  </script>
+</body>
+</html>
